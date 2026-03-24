@@ -1,0 +1,122 @@
+.comunidade-container {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(180deg, #1b0b2e, #2b0f45);
+  color: #cfe9ff;
+}
+
+/* HEADER */
+.comunidade-header {
+  height: 60px;
+  background-color: #2d1846;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  justify-content: space-between;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.menu {
+  font-size: 22px;
+  color: #d946ef;
+  cursor: pointer;
+}
+
+.title {
+  color: #d946ef;
+}
+
+.header-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 200px;
+}
+
+.home-icon {
+  color: #d946ef;
+}
+
+.header-center input {
+  width: 270px;
+  padding: 6px 14px;
+  border-radius: 18px;
+  border: none;
+  background-color: #3a235a;
+  color: white;
+}
+
+.header-right .profile {
+  color: #d946ef;
+  font-size: 18px;
+  padding: 60px;
+}
+
+/* MAIN */
+.comunidade-main {
+  height: calc(100vh - 60px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.comunidade-img {
+  width: 200px;
+}
+
+.comunidade-main h1 {
+  font-size: 26px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* GRUPO */
+.grupo-box {
+  width: 330px;
+  padding: 12px;
+  background-color: #2d1846;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.grupo-box strong {
+  color: #9747FF;
+}
+
+/* DÚVIDA */
+.duvida-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 595px;
+}
+
+.duvida-box input {
+  width: 320px;
+  padding: 13px 20px;
+  border-radius: 22px;
+  border: none;
+  background-color: #3a235a;
+  color: white;
+  align-items: center;
+}
+
+.duvida-box button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background-color: #7c3aed;
+  color: white;
+  font-size: 18px;
+}
